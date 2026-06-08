@@ -1,6 +1,6 @@
-export const favouritesReducer = (state, action) => {
+export const FavouritesReducer = (state, action) => {
 
-    
+
     switch (action.type) {
 
         case "TOGGLE_FAVOURITE":

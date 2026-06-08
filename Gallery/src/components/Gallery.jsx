@@ -1,7 +1,7 @@
-import useFetchPhotos from "../hooks/useFetchPhotos";
+import useFetchPhotos from "../hooks/Usefetchphotos.jsx";
 import PhotoCard from "./PhotoCard";
 import { useState, useCallback, useMemo, useReducer, useEffect } from "react";
-import { favouritesReducer } from "../reducers/favouritesreducer.jsx";
+import { FavouritesReducer } from "../reducers/FavouritesReducer.jsx.jsx";
 
 function Gallery() {
 
@@ -14,7 +14,7 @@ function Gallery() {
 
 
 
-    
+
     const filteredPhotos = useMemo(() => {
         return photos.filter((photo) =>
             photo.author
@@ -25,8 +25,8 @@ function Gallery() {
 
 
 
-    const [favourites, dispatch] = useReducer(
-        favouritesReducer, [], () => {
+    const [favourites, dispatch] = useReducer(FavouritesReducer, [],
+        () => {
             const saved = localStorage.getItem("favourites");
             return saved ? JSON.parse(saved) : [];
         }
@@ -50,7 +50,7 @@ function Gallery() {
         });
     };
 
-   
+
     if (loading) {
         return (
             <div className="flex justify-center items-center h-screen">
@@ -71,8 +71,8 @@ function Gallery() {
     return (
         <div className="p-6">
 
-            <h1 className="text-3xl font-bold text-center mb-8">
-                PHOTO GALLERY
+            <h1 className="text-3xl font-bold text-purple-500 text-center mb-8">
+                OUR GALLERY
             </h1>
 
             <div className="mb-6">
