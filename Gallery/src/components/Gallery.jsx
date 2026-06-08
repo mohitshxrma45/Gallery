@@ -1,7 +1,7 @@
-import useFetchPhotos from "../hooks/Usefetchphotos.jsx";
-import PhotoCard from "./PhotoCard";
+import useFetchPhotos from "../Hooks/useFetchPhotos.jsx";
+import PhotoCard from "./PhotoCard.jsx";
 import { useState, useCallback, useMemo, useReducer, useEffect } from "react";
-import { FavouritesReducer } from "../reducers/FavouritesReducer.jsx.jsx";
+import { FavouritesReducer } from "../reducers/Favouritesreducer.jsx";
 
 function Gallery() {
 
